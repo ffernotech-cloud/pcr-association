@@ -1,0 +1,19 @@
+body{margin:0;font-family:Inter,sans-serif;color:#1a1a1a;background:#fff}*{box-sizing:border-box}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0}p{margin:0;line-height:1.6}
+.w{max-width:1160px;margin:0 auto;padding:0 32px}.hd{border-bottom:1px solid #e8e2e0;background:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 0}
+.nav a{color:#1a1a1a;text-decoration:none;font-weight:500;margin-left:22px}.nav a.on{color:#A80C25;font-weight:700}
+.lg{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#A80C25}
+.btn{display:inline-block;background:#A80C25;color:#fff!important;padding:14px 24px;border-radius:6px;font-weight:600;text-decoration:none;margin-left:0!important}
+.btn2{display:inline-block;border:2px solid #fff;color:#fff;padding:12px 24px;border-radius:6px;font-weight:600;text-decoration:none}
+.ph{background:#e9e3e1;color:#5a4f4c;display:flex;align-items:center;justify-content:center;font-size:14px;text-align:center;border-radius:8px;padding:12px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{background:#fff;border:1px solid #e8e2e0;border-radius:10px;padding:24px}
+.num{width:44px;height:44px;border-radius:8px;background:#A80C25;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:16px}
+.sec{padding:72px 0}.alt{background:#f6f3f2}.red{background:#A80C25;color:#fff}
+.ft{background:#1a1a1a;color:#e8e2e0;padding:48px 0}.ft a{color:#e8e2e0;text-decoration:none;display:block;margin-top:8px}
+.tag{display:inline-block;background:#f6e3e6;color:#8a0a1f;font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px}
+label{display:block;font-weight:600;margin-bottom:6px}input,textarea{width:100%;padding:12px;border:1px solid #bdb3b0;border-radius:6px;font:inherit;margin-bottom:16px}
+img{max-width:100%;height:auto}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #1a1a1a;outline-offset:2px}
+@media(max-width:800px){.g3{grid-template-columns:1fr!important}.sec{padding:48px 0}h1{font-size:34px!important}.nav a{margin-left:0;margin-right:16px}}

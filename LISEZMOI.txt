@@ -1,0 +1,26 @@
+SITE VITRINE - Association Prise de conscience et Révolution (PCR)
+
+CONTENU
+- index.html, qui-sommes-nous.html, organisation.html, domaines-action.html,
+  actualites.html, adherer.html, nous-soutenir.html
+- css/style.css : couleurs et mise en page (rouge principal : #A80C25)
+- images/ : logo et icône du site
+
+OUVRIR LE SITE
+Double-cliquez sur index.html (aucune installation nécessaire).
+
+METTRE EN LIGNE
+Envoyez tout le contenu du dossier dans le dossier public_html (ou www) de
+votre hébergement, via le gestionnaire de fichiers ou un client FTP.
+
+A COMPLETER AVANT LA MISE EN LIGNE
+- Remplacer tous les textes entre crochets : [TÉLÉPHONE], [E-MAIL], [NOM],
+  [PHOTO], [00], [JJ/MM/AAAA], numéros de compte et Mobile Money.
+- Remplacer les cadres [PHOTO] par de vraies images (format WebP ou JPG
+  compressé) dans le dossier images/.
+- Choisir le slogan définitif (logo : « Ensemble pour un avenir meilleur » ;
+  statuts : « Ensemble : nous vaincrons »).
+- Formulaires (adhésion, partenariat) : ils n'envoient rien pour l'instant.
+  Les relier à un service de formulaires (Formspree, Getform...) en changeant
+  l'attribut action de la balise <form>, ou migrer vers WordPress.
+- Ajouter les pages Mentions légales et Confidentialité.
